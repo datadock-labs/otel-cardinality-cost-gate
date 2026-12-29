@@ -1,0 +1,53 @@
+{
+  "name": "@datadock-labs/otel-cardinality-cost-gate",
+  "version": "1.0.0",
+  "description": "Offline OpenTelemetry cardinality explosion, collector pipeline, trace sampling & structured logging cost gate. Zero dependencies, zero egress.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DataDock Labs",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "otel-cardinality-gate": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "opentelemetry",
+    "otel",
+    "prometheus",
+    "cardinality",
+    "observability",
+    "finops",
+    "datadog",
+    "grafana",
+    "structured-logging",
+    "semconv",
+    "sarif",
+    "github-action",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datadock-labs/otel-cardinality-cost-gate.git"
+  },
+  "homepage": "https://datadock-labs.github.io/",
+  "bugs": {
+    "url": "https://datadock-labs.github.io/support.html"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
